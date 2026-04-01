@@ -1,0 +1,9 @@
+{
+    "num_samples": 1319,
+    "num_scores": 1319,
+    "timeout_samples": 0,
+    "empty_samples": 0,
+    "acc": 0.0,
+    "time_use_in_second": 860.5692732334137,
+    "time_use_in_minite": "14:20"
+}
